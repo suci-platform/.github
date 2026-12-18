@@ -55,7 +55,7 @@ NYDFS 500, OSFI E-23, B-13, Quebec Law 25 and more).
 - 📘 [Product Document](https://github.com/suci-platform/suci-docs/blob/main/product/Suci_Product_Document.md): vision, features, competitive analysis, requirements, architecture, roadmap
 - ✨ [Feature list](https://github.com/suci-platform/suci-docs/blob/main/product/Suci_Feature_List.md): every feature, with an asterisk where Sūci leads
 - 👥 [User journeys](https://github.com/suci-platform/suci-docs/blob/main/product/Suci_User_Journeys.md): how analysts, curators, compliance, agents, administrators and examiners use Sūci
-- 🗓️ [Sprint plan](https://github.com/suci-platform/suci-docs/blob/main/product/Suci_Sprint_Plan.md): Release 1 (alpha) in Q1 2027 to general availability in Q4 2027
+- 🗓️ [Sprint plan](https://github.com/suci-platform/suci-docs/blob/main/product/Suci_Sprint_Plan.md): releases R1 (alpha) to R4 (general availability), then R5
 - 🧪 [Test strategy](https://github.com/suci-platform/suci-docs/blob/main/product/Suci_Test_Strategy.md)
 
 ## Built with
